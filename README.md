@@ -56,6 +56,41 @@ AI 助手 skill 支持 Claude Code 和 Codex。装上后直接问「替朋友担
 
 ---
 
+## 总枢纽：从这里去三块
+
+这本书是总入口。下面三块互相连通——本书的条目、专题仓、主站的书和音视频，都从这里进出。
+
+### 中国
+
+本书 802 条以中国大陆现行制度为主体，常用的先从这几章进：
+
+- [没钱的时候怎么活](book/07-没钱的时候怎么活.md)——失业、被欠薪、身上没钱时能领什么、去哪求助
+- [法律与财产安全](book/08-别把自己搭进去.md)——担保、恋爱大额转账、被举报时第一步做什么
+- [租房与买房](book/15-租房与买房.md)——押金被扣、房东赶人、想搬去乡下能不能买农村的房
+- [看病](book/24-看病.md)——医保怎么用、就医怎么少花冤枉钱
+- [家庭应急装备清单](docs/家庭应急装备清单.md)——停电、断网、突发状况时家里该备什么
+
+### 美国
+
+写给在美国生活、或正准备去的华人（本书各章带「美国」的条目是同一批内容的分散版，这里是集中入口）：
+
+- [车辆维护与维修知识库](https://github.com/Ezra-Zhao/vehicle-repair-principles)——修车原理五大体系与动画系列；特别篇：[出车祸后从现场到理赔走完一遍（加州版）](https://github.com/Ezra-Zhao/vehicle-repair-principles/blob/main/notes/06-accident-guide.md)
+- [美国法律学习笔记](https://github.com/Ezra-Zhao/US-Law-Study)——中英西三语对照：备考、案例、常用法律常识
+- [CPA 与税务学习笔记](https://github.com/Ezra-Zhao/CPA-Tax-Study)——CPA 备考、日常税务与保险法基础
+- [美国就医与医疗学习笔记](https://github.com/Ezra-Zhao/US-Healthcare-Study)——就医流程、执照备考、医疗法规
+- [速查表工具站](https://ezra-zhao.github.io/cheatsheet-pages/)——500 多页命令速查，在线检索
+
+### 信仰
+
+- [主站 ezrazhao.com](https://ezrazhao.com/)——讲道、每日灵修、赞美诗、图书的总站
+- [图书页](https://ezrazhao.com/books.html)——已出版图书与购买入口
+- [讲道分享仓 Sermon-Sharing](https://github.com/Ezra-Zhao/Sermon-Sharing)——讲道稿原文仓
+- 播客：[每日灵修｜2 分钟读经与祷告](https://castbox.fm/channel/id7461795) · [瓦器分享｜圣经讲解与讲道](https://castbox.fm/channel/id7462659)
+
+<sub>枢纽样张：每块先放首批入口，验看后再逐批补全；被链的仓会在各自 README 顶部回链到这里。</sub>
+
+---
+
 ## 这本书想回答的问题
 
 | 问题 | 去哪看 |
